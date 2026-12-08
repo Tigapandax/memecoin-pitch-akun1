@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One-line memecoin pitch: name plus pitch in one sentence, at most 160 characters.
 const ENTRY =
-  "SNOOZE ($SNZ) is the anti-hustle coin that only mints when you ignore your portfolio, so the laziest holders get rich first.";
+  "SNOOZE ($SNZ) is the anti-hustle coin: it mints only while you ignore your portfolio, so the laziest holders get rich first.";
 const MAX = 160;
 
 function validate(s: string): void {
